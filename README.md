@@ -5,6 +5,10 @@ Implement non-blocking system for multitasking on ESP32
 Each program has a timing between each interval. 
 If current time - last event time >= interval -> reset last event time -> activate task
 
+Requirement:
+  Adafruit SSD1306 library
+  Adafruit DHT sensors library
+
 ESP32
 DHT11
 OLED screen I2C SSD1306 128x64
@@ -17,3 +21,6 @@ GPIO 22 -> OLED SCL -> clock line
 
 Future update:
 Add more sensors, generalize the task management system, add another oled screen.
+Implement logarithm-based graph.
+Add api for web.
+Reduce size, put on protoboard, 3d print case for it.
