@@ -19,6 +19,10 @@ GPIO 21 -> OLED SDA -> data line
 GPIO 22 -> OLED SCL -> clock line
 
 
+https://app.cirkitdesigner.com/project/e70a7edd-232c-4be4-bca7-6c3d159a7e10
+
+
+
 Future update:
 Add more sensors, generalize the task management system, add another oled screen.
 Implement logarithm-based graph.
